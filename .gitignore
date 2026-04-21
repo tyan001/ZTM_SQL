@@ -1,0 +1,6 @@
+
+# folders
+.idea
+.vscode
+ztm_postgres.env
+Data*
